@@ -6757,4 +6757,304 @@
   font-weight: 500;
 }
 
+/* ==========================================================================
+   V-LUSH DIRECT SHORTCUTS & ATELIER PORTAL
+   ========================================================================== */
+
+/* Topbar Pill Button */
+.workbench-vlush-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, rgba(216, 74, 88, 0.22) 0%, rgba(197, 160, 129, 0.18) 100%);
+  border: 1px solid rgba(216, 74, 88, 0.4);
+  color: #F8E8E8;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 10px rgba(216, 74, 88, 0.15);
+}
+
+.workbench-vlush-btn:hover {
+  background: linear-gradient(135deg, rgba(216, 74, 88, 0.38) 0%, rgba(197, 160, 129, 0.28) 100%);
+  border-color: rgba(216, 74, 88, 0.65);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(216, 74, 88, 0.25);
+  color: #FFF;
+}
+
+.workbench-vlush-btn .vlush-ext-icon {
+  opacity: 0.75;
+  transition: transform 0.2s ease;
+}
+
+.workbench-vlush-btn:hover .vlush-ext-icon {
+  transform: translate(1px, -1px);
+  opacity: 1;
+}
+
+/* Header Compact Pill (Mobile view) */
+.header-vlush-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background: rgba(216, 74, 88, 0.12);
+  border: 1px solid rgba(216, 74, 88, 0.25);
+  color: #D84A58;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.header-vlush-btn:hover {
+  background: rgba(216, 74, 88, 0.22);
+  color: #B23A48;
+}
+
+/* Sidebar V-Lush Atelier Card */
+.atelier-vlush-card {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, rgba(32, 28, 28, 0.7) 0%, rgba(45, 30, 34, 0.8) 100%);
+  border: 1px solid rgba(216, 74, 88, 0.25);
+  box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.4);
+}
+
+.vlush-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.vlush-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.vlush-symbol {
+  color: #D84A58;
+  font-size: 0.85rem;
+}
+
+.vlush-card-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #F8E8E8;
+  letter-spacing: 0.02em;
+}
+
+.vlush-live-badge {
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6E8C6E;
+  background: rgba(110, 140, 110, 0.18);
+  border: 1px solid rgba(110, 140, 110, 0.35);
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.vlush-card-desc {
+  font-size: 0.74rem;
+  color: #D5C7C3;
+  line-height: 1.4;
+  margin: 0 0 10px 0;
+  font-style: italic;
+}
+
+.vlush-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.vlush-action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 0.72rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.vlush-action-btn.primary {
+  background: rgba(216, 74, 88, 0.25);
+  color: #FFF;
+  border: 1px solid rgba(216, 74, 88, 0.45);
+}
+
+.vlush-action-btn.primary:hover {
+  background: #D84A58;
+  border-color: #D84A58;
+}
+
+.vlush-action-btn.secondary {
+  background: rgba(255, 255, 255, 0.05);
+  color: #B5ABA7;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.vlush-action-btn.secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFF;
+}
+
+/* Landing Page V-Lush Card */
+.landing-vlush-card {
+  margin: 16px 0;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(216, 74, 88, 0.08) 0%, rgba(197, 160, 129, 0.08) 100%);
+  border: 1px solid rgba(216, 74, 88, 0.22);
+  position: relative;
+  overflow: hidden;
+}
+
+.landing-vlush-card::before {
+  content: '';
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, rgba(216, 74, 88, 0.18) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.vlush-card-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.vlush-tag {
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  color: #D84A58;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.vlush-live-pill {
+  font-size: 0.62rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(110, 140, 110, 0.16);
+  border: 1px solid rgba(110, 140, 110, 0.32);
+  color: #6E8C6E;
+  font-weight: 600;
+}
+
+.vlush-headline {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+.vlush-subline {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  margin: 0 0 12px 0;
+}
+
+.vlush-buttons-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.vlush-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: #D84A58;
+  color: #FFF;
+  font-size: 0.76rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(216, 74, 88, 0.3);
+}
+
+.vlush-primary-btn:hover {
+  background: #B23A48;
+  transform: translateY(-1px);
+}
+
+.vlush-ghost-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: var(--text-primary);
+  font-size: 0.74rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.vlush-ghost-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+/* AuraDesireTab V-Lush Capsule */
+.aura-vlush-capsule {
+  margin: 18px 0;
+  padding: 16px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(216, 74, 88, 0.12) 0%, rgba(30, 24, 28, 0.6) 100%);
+  border: 1px solid rgba(216, 74, 88, 0.35);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.aura-vlush-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.aura-vlush-title {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: #F8E8E8;
+  margin: 0;
+}
+
+.aura-vlush-desc {
+  font-size: 0.78rem;
+  color: #E2D5D1;
+  line-height: 1.45;
+  margin: 0;
+}
+
+
 

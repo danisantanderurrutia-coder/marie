@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { Sparkles, Wind, LayoutGrid, ChevronRight, Lock, EyeOff, LifeBuoy } from 'lucide-react';
+import { Sparkles, Wind, LayoutGrid, ChevronRight, Lock, EyeOff, LifeBuoy, ExternalLink } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import LanguageSwitch from './LanguageSwitch';
 import { readJSON, dayKey } from '../utils/storage';
@@ -68,6 +68,39 @@ export default function Landing({ openModule, goToTab, openSupport }) {
           <button className="mx-btn ghost" onClick={() => { playSoftTap(); goToTab('space'); }}>
             <LayoutGrid size={17} aria-hidden="true" /> {t('landing.ctaSpace')}
           </button>
+        </div>
+      </div>
+
+      {/* V-Lush Lingerie & D2C Web Showcase */}
+      <div className="landing-vlush-card glass-panel">
+        <div className="vlush-card-badge-row">
+          <span className="vlush-tag">✦ V-LUSH • BRAND & ATELIER</span>
+          <span className="vlush-live-pill">Live on GitHub</span>
+        </div>
+        <h3 className="vlush-headline font-serif">Pure where it matters, sensual everywhere else.</h3>
+        <p className="vlush-subline">
+          {t('vlush.desc') || 'Colección de lencería de Marie & Daniel con Gyno-Safe Zone y encaje italiano.'}
+        </p>
+        <div className="vlush-buttons-row">
+          <a 
+            href="https://danisantanderurrutia-coder.github.io/vlush/" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            className="vlush-primary-btn"
+          >
+            <span>{t('vlush.openLive') || 'V-Lush Web (GitHub)'}</span>
+            <ExternalLink size={13} />
+          </a>
+          <a 
+            href="https://github.com/danisantanderurrutia-coder/vlush" 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            className="vlush-ghost-btn"
+            title="Repositorio en GitHub"
+          >
+            <span>{t('vlush.openRepo') || 'GitHub Repo'}</span>
+            <ExternalLink size={12} />
+          </a>
         </div>
       </div>
 

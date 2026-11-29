@@ -5,6 +5,17 @@ export const TRANSLATIONS = {
     brandEdition: 'Wild Rose · Ikigai',
     brandTagline: 'Atelier & Sanctuary',
     
+    // V-Lush Direct Shortcut
+    vlush: {
+      navBadge: 'V-Lush Web',
+      navTitle: 'V-Lush Web (GitHub Pages)',
+      sidebarTitle: 'V-Lush Lingerie',
+      tagline: 'Pure where it matters, sensual everywhere else.',
+      desc: 'Marie & Daniel’s sensory intimate brand with Gyno-Safe Zone and Italian lace.',
+      openLive: 'V-Lush Web (GitHub)',
+      openRepo: 'GitHub Repo'
+    },
+    
     // Top utility bar
     simulatorIphone: 'iPhone 16 Pro',
     modeWebAtelier: 'Web Atelier',
@@ -479,6 +490,17 @@ export const TRANSLATIONS = {
     brandEdition: 'Wilde Rose · Ikigai',
     brandTagline: 'Atelier & Refugium',
     
+    // V-Lush Direct Shortcut
+    vlush: {
+      navBadge: 'V-Lush Web',
+      navTitle: 'V-Lush Web (GitHub Pages)',
+      sidebarTitle: 'V-Lush Lingerie',
+      tagline: 'Pure where it matters, sensual everywhere else.',
+      desc: 'Maries & Daniels sinnliche Lingerie-Kollektion mit Gyno-Safe Zone und italienischer Spitze.',
+      openLive: 'V-Lush Web (GitHub)',
+      openRepo: 'GitHub-Repo'
+    },
+    
     // Top utility bar
     simulatorIphone: 'iPhone 16 Pro',
     modeWebAtelier: 'Web-Atelier',
@@ -952,6 +974,17 @@ export const TRANSLATIONS = {
     brandName: 'Marie',
     brandEdition: 'Rosa Silvestre · Ikigai',
     brandTagline: 'Atelier & Santuario',
+    
+    // V-Lush Direct Shortcut
+    vlush: {
+      navBadge: 'V-Lush Web',
+      navTitle: 'V-Lush Web (GitHub Pages)',
+      sidebarTitle: 'V-Lush Lencería',
+      tagline: 'Pure where it matters, sensual everywhere else.',
+      desc: 'Marca de lencería sensorial de Marie & Daniel con Gyno-Safe Zone y encaje italiano.',
+      openLive: 'V-Lush Web (GitHub)',
+      openRepo: 'Repo en GitHub'
+    },
     
     // Top utility bar
     simulatorIphone: 'iPhone 16 Pro',

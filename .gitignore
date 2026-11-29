@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Nested standalone projects
+vlush/
+Vlush/
+

@@ -13,7 +13,8 @@ import {
   Moon,
   Sun,
   Zap,
-  RotateCw
+  RotateCw,
+  ExternalLink
 } from 'lucide-react';
 import { playSoftChime, playUnlockChime, playSoftTap } from '../utils/audio';
 import { useLanguage } from '../context/LanguageContext';
@@ -825,6 +826,37 @@ export default function AuraDesireTab({ soundEnabled }) {
                 </span>
               </button>
             </div>
+          </div>
+
+          {/* V-Lush Direct Capsule */}
+          <div className="aura-vlush-capsule glass-panel">
+            <div className="aura-vlush-head">
+              <span className="hero-category-tag">✦ V-Lush Atelier</span>
+              <a 
+                href="https://danisantanderurrutia-coder.github.io/vlush/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="vlush-action-btn primary"
+                style={{ padding: '4px 10px', fontSize: '0.72rem' }}
+              >
+                <span>{language === 'de' ? 'V-Lush Web öffnen' : language === 'en' ? 'Open V-Lush Web' : 'Ir a V-Lush Web'}</span>
+                <ExternalLink size={12} />
+              </a>
+            </div>
+            <h4 className="aura-vlush-title font-serif">
+              {language === 'de'
+                ? 'Seda & Fuego: Die sinnliche Lingerie-Kollektion von Marie & Daniel'
+                : language === 'en'
+                ? 'Silk & Fire: Marie & Daniel’s sensory lingerie collection'
+                : 'Seda & Fuego: La colección de lencería sensorial de Marie & Daniel'}
+            </h4>
+            <p className="aura-vlush-desc">
+              {language === 'de'
+                ? 'Gyno-Safe Zone aus 100% ungebleichter GOTS-Biobaumwolle und italienische Spitze. Direkt auf GitHub Pages verfügbar.'
+                : language === 'en'
+                ? 'Gyno-Safe Zone in 100% raw GOTS organic cotton and Italian lace. Live on GitHub Pages.'
+                : 'Gyno-Safe Zone en 100% algodón orgánico crudo GOTS y encaje italiano. Disponible en vivo en GitHub Pages.'}
+            </p>
           </div>
 
           {/* Manifiesto Táctil de las Espinas */}

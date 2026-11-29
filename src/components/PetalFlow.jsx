@@ -70,6 +70,17 @@ export default function PetalFlow({
           featured: true
         },
         {
+          key: 'vlush',
+          icon: Sparkles,
+          title: 'V-Lush • Brand & Atelier',
+          desc: language === 'de'
+            ? 'Direkt zur V-Lush Web & Pre-Order auf GitHub Pages.'
+            : language === 'en'
+            ? 'Direct access to V-Lush Web & Pre-Order on GitHub Pages.'
+            : 'Acceso directo a V-Lush Web & Preventa en GitHub Pages.',
+          action: () => window.open('https://danisantanderurrutia-coder.github.io/vlush/', '_blank')
+        },
+        {
           key: 'sanctuary',
           icon: Flame,
           title: t('ikigai.petals.fire.tools.sanctuary.title'),

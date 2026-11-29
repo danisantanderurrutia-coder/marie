@@ -16,7 +16,8 @@ import {
   VolumeX,
   Shield,
   LayoutGrid,
-  Lock
+  Lock,
+  ExternalLink
 } from 'lucide-react';
 import { playSoftTap } from '../utils/audio';
 import { useLanguage } from '../context/LanguageContext';
@@ -112,6 +113,19 @@ export default function PhoneFrame({
         <div className="workbench-controls">
           {/* Language Selector in Topbar */}
           <LanguageSwitch variant="compact" />
+
+          {/* V-Lush Direct Shortcut */}
+          <a
+            href="https://danisantanderurrutia-coder.github.io/vlush/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="workbench-vlush-btn"
+            title={currentStrings.vlush?.navTitle || 'V-Lush Web (GitHub Pages)'}
+          >
+            <Sparkles size={12} color="#D84A58" />
+            <span className="font-serif">V-Lush Web</span>
+            <ExternalLink size={11} className="vlush-ext-icon" />
+          </a>
 
           {onLockApp && (
             <button
@@ -264,6 +278,41 @@ export default function PhoneFrame({
 
             {/* Sidebar Bottom: Quick utility actions & Mobile Sync */}
             <div className="atelier-sidebar-bottom-section">
+              {/* V-Lush Atelier Card */}
+              <div className="atelier-vlush-card glass-panel">
+                <div className="vlush-card-head">
+                  <div className="vlush-title-row">
+                    <span className="vlush-symbol">✦</span>
+                    <span className="vlush-card-title font-serif">{currentStrings.vlush?.sidebarTitle || 'V-Lush'}</span>
+                  </div>
+                  <span className="vlush-live-badge">Online</span>
+                </div>
+                <p className="vlush-card-desc font-serif">
+                  “{currentStrings.vlush?.tagline || 'Pure where it matters, sensual everywhere else.'}”
+                </p>
+                <div className="vlush-card-actions">
+                  <a
+                    href="https://danisantanderurrutia-coder.github.io/vlush/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="vlush-action-btn primary"
+                  >
+                    <span>{currentStrings.vlush?.openLive || 'V-Lush Web (GitHub)'}</span>
+                    <ExternalLink size={11} />
+                  </a>
+                  <a
+                    href="https://github.com/danisantanderurrutia-coder/vlush"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="vlush-action-btn secondary"
+                    title="Repositorio en GitHub"
+                  >
+                    <span>{currentStrings.vlush?.openRepo || 'Repo GitHub'}</span>
+                    <ExternalLink size={10} />
+                  </a>
+                </div>
+              </div>
+
               <div className="sidebar-quick-actions">
                 <button 
                   className="sidebar-action-btn"

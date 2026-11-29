@@ -1,5 +1,5 @@
 import React from 'react';
-import { Volume2, VolumeX, Shield } from 'lucide-react';
+import { Volume2, VolumeX, Shield, ExternalLink } from 'lucide-react';
 import { playSoftTap } from '../utils/audio';
 import { useLanguage } from '../context/LanguageContext';
 import LanguageSwitch from './LanguageSwitch';
@@ -53,6 +53,17 @@ export default function Header({
 
         {/* Quick Actions (Language, Sound, Discreet) */}
         <div className="header-quick-actions">
+          <a
+            href="https://danisantanderurrutia-coder.github.io/vlush/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="compact-action-btn header-vlush-btn"
+            title={currentStrings.vlush?.navTitle || 'V-Lush Web (GitHub Pages)'}
+          >
+            <span>✦ V-Lush</span>
+            <ExternalLink size={10} style={{ opacity: 0.7 }} />
+          </a>
+
           <LanguageSwitch variant="compact" showIcon={false} />
 
           <button 
